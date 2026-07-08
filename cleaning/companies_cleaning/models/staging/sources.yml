@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: depi_project
+    schema: public
+    tables:
+      - name: raw_companies
+        description: "Raw companies data from Companies House API"

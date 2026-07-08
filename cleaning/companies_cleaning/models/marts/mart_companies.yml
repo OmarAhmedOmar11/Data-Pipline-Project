@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: mart_companies
+    description: "Cleaned and classified companies data"
+    columns:
+      - name: company_number
+        tests:
+          - unique
+          - not_null
+      - name: company_name
+        tests:
+          - not_null
+      - name: is_active
+        tests:
+          - not_null
