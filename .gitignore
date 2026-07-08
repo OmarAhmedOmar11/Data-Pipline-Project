@@ -8,3 +8,7 @@ venv/
 *.gpg
 *.log
 logs/
+orchestration/airflow.db
+orchestration/airflow.db-shm
+orchestration/airflow.db-wal
+orchestration/simple_auth_manager_passwords.json.generated
