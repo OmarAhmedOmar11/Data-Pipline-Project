@@ -23,3 +23,13 @@ Ingestion (Python) → Storage (PostgreSQL) → Cleaning (dbt) → Orchestration
 
 ## Data Source
 Companies House UK — free, legal, government registry API
+
+## Database Export
+
+The full dataset (raw + cleaned companies) is available for download here:
+
+🔗 [Database Export (SQL dump)](https://drive.google.com/file/d/12eqtrDn_2v790puf1afzbQe4QV5vsgbz/view?usp=drive_link)
+
+### How to import it
+1. Download `database_export.sql` from the link above
+2. Run: `psql -U depi_user -d depi_project < database_export.sql`
